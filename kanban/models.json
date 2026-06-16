@@ -1,0 +1,22 @@
+{
+  "_comment": "Provider-aware model routing. Same structure as cyanluna.skills; keys renamed to research agents, routes preserved.",
+  "claude": {
+    "Architect":  "opus",
+    "Referee":    "sonnet",
+    "Runner":     "opus",
+    "Replicator": "sonnet",
+    "Auditor":    "sonnet",
+    "Verifier":   "sonnet",
+    "Framer":     "opus"
+  },
+  "codex": {
+    "Architect":  "gpt-5.4",
+    "Referee":    "gpt-5.4",
+    "Runner":     "gpt-5.3-codex",
+    "Replicator": "gpt-5.3-codex",
+    "Auditor":    "gpt-5.4",
+    "Verifier":   "gpt-5.3-codex",
+    "Framer":     "gpt-5.2"
+  },
+  "_routing_note": "Under Codex, kanban-run and kanban-batch-run resolve pipeline agents to the higher-capability Codex route."
+}
