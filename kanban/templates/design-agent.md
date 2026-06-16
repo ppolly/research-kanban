@@ -13,6 +13,9 @@ Write a research design that a skeptic could attack:
 - Confounds and how the design separates the effect from them.
 - `done_when`: the gates. Each item verifiable and able to fail — reproduction tolerance, invariance conditions (e.g. κ=0), required statistical outcome, provenance completeness.
 
+### If the claim is to improve a KPI (intervention cards)
+Consult `interventions.md`. State the network context (dense grid / arterial / freeway). Enumerate context-appropriate interventions, rank by feasibility × expected effect, and pick one with justification against the ranking. Default the speed/delay lever on a dense grid to signal control. Never propose a freeway tool (ramp metering, variable speed limits) on a surface grid. If proposing link removal / lane closure, cite a `done` card demonstrating the Braess precondition in the target subnetwork, or add that demonstration as a dependency — never assume it. Put the expected effect (direction + rough magnitude) and the feasibility class into `done_when`.
+
 ## manuscript
 Write a section plan:
 - Section outline and the ordered claims it will make.

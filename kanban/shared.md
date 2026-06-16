@@ -11,6 +11,8 @@ Question -> Design -> Design Review -> Execute -> Audit -> Verify -> Done
 
 Agents: Architect (Design), Referee (Design Review), Runner + Replicator (Execute), Auditor (Audit), Verifier (Verify), Framer (refine, out-of-band).
 
+For KPI-improvement cards, Architect and the Explore agent consult `kanban/interventions.md`, which ranks interventions by feasibility × expected effect per network context (default speed/delay lever on a dense grid: signal control).
+
 ## API
 
 Base: the local kanban-board API (see `kanban-board/plugins/kanban-api.ts`). All calls include the project from `.claude/kanban.json`.

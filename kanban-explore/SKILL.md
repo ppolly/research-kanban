@@ -18,7 +18,7 @@ Use when you have a research direction but not yet a concrete plan. Explores bot
 2. Launch an Explore agent with a structured prompt covering: (A) codebase/infra structure relevant to the topic; (B) existing results and `done` cards that bear on it; (C) prior art and the gap (name the references); (D) constraints (data, compute, venue).
 3. Produce a report: current state → key findings → 2–3 directions with pros/cons → recommendation. For each direction, note what would falsify the central claim.
 4. The user chooses a direction (or "Cancel — save report only").
-5. Seed 3–7 phased cards, each tagged `phase:N`, with `card_type` set (experiment or manuscript), linked to the report and to the relevant epic.
+5. Seed 3–7 phased cards, each tagged `phase:N`, with `card_type` set (experiment or manuscript), linked to the report and to the relevant epic. For KPI-improvement topics, the report includes a ranked intervention shortlist (feasibility × effect from `interventions.md`), leads with realistic levers (e.g. signal control on a dense grid), and flags low-feasibility levers with the reason; never seed an exotic intervention (e.g. lane closure) as a phase-1 card for a practical KPI goal.
 6. Save the full report permanently as an `[Explore]` epic (`#REPORT_ID`).
 
 **Cancel path**: the report is still saved as an epic; no phased cards are created.

@@ -92,6 +92,14 @@ The `done_when` gate chain ties it together: Architect writes verifiable gates, 
 
 ---
 
+## Intervention prioritization
+
+For any card whose goal is to move a KPI, interventions are ranked by **feasibility × expected effect in the target network**, not by theoretical interest. The prior lives in `kanban/interventions.md`. On a dense signalized grid (the LiveSUMO target), the default lever for raising average speed or cutting delay is **signal control** — adaptive/coordinated timing, ~10–30% travel-time gains — with **cordon pricing** as the large policy-level lever (NYC 2025: +15% CBD speed, −25% relief-zone delay). **Lane closure / link removal is conditional**: allowed only where a Braess precondition is first demonstrated in the subnetwork, and even then the effect is bounded and modest (real Manhattan pedestrianization cases gained less than projected). Freeway-only tools (ramp metering, variable speed limits) are never proposed for a surface grid.
+
+This splits the portfolio cleanly. The Braess/PoA papers are **theory** — when and where the paradox exists — and are not gated. Any **applied** "improve KPI" card defaults to signal control and must justify its lever against the prior: Architect ranks and justifies, Referee rejects an infeasible or precondition-less intervention regardless of other scores. Tag cards `theory` vs `applied`.
+
+---
+
 ## Commands
 
 `/kanban` — list board; `/kanban add <title>`, `/kanban move <ID> <status>`, `/kanban edit <ID>`, `/kanban remove <ID>`, `/kanban stats`, `/kanban context` (session handoff).
@@ -124,8 +132,9 @@ A map of the LiveSUMO portfolio onto the board. Statuses reflect where each piec
 | C5 | E3 | manuscript | L3 | **Audit** | Static-theory / bike paper (`paper_braess_bike`, TR-B); results in hand: Kendall τ=0.867 on Winnipeg at rgap 1e-4, certified absence on Sioux Falls across 5,000+ solves, BOCS-class surrogate repair, bike-lane reallocation |
 | C6 | E4 | experiment | L2 | **Done** | B2-NYC real-geometry twin (in-sim baseline; 5 NYC sources: OSM, MTA GTFS, MTA Subway-OD 2024, NYC TLC yellow taxi 2024) — flagged reusable |
 | C7 | E4 | infra | L1 | **Done** | LiveSUMO backend on Gemini 2.5 Flash; Chicago CDOT historical snapshot (`4g9f-3jbs`) |
+| C8 | E1 | experiment | L3 | **Question** | Applied KPI demo (`applied`): raise average speed on B2-NYC by ranking and testing signal-control interventions (adaptive/coordinated) vs. alternatives; lane closure gated on first demonstrating a Braess link |
 
-Two live fronts: **C4** (run the Gate A certification) and **C5** (audit then write the bike paper). C2/C3 are done; C1 needs only the title-and-compile pass; C6/C7 are shared infra.
+Two live fronts: **C4** (run the Gate A certification) and **C5** (audit then write the bike paper). C2/C3 are done; C1 needs only the title-and-compile pass; C6/C7 are shared infra. **C8** seeds the proposal's applied/deployment angle — a feasibility-ranked signal-control KPI demo on the shared B2-NYC twin.
 
 ---
 

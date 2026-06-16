@@ -57,6 +57,10 @@ Average ≥ 4.0 → approved. Any 1, or average < 3.0 → changes requested + re
 
 `done_when` is the falsifiable gate set (the project's "Gate A / Gate R" idea). Architect writes gates a skeptic could check and that could fail — e.g. "headline effect reproduces within ±X% across N seeds", "κ=0 invariance holds", "all cited numbers trace to a `done` card", "manuscript compiles with zero undefined references". Vague gates ("results look good") must be rejected by Referee.
 
+## 5b. Intervention prior for KPI cards
+
+Add `kanban/interventions.md`: an evidence-based ranking of traffic interventions by feasibility × expected KPI effect, segmented by network context (dense signalized grid / arterial / freeway). For a dense grid, default the speed/delay lever to signal control (adaptive/coordinated); rank cordon pricing as the large policy-level lever; mark ramp metering and variable speed limits as freeway-only; gate lane closure / link removal (Braess exploitation) on a demonstrated precondition. Wire it in: for any KPI card, Architect states the network context, enumerates context-appropriate candidates, ranks by feasibility × effect, and justifies the chosen lever — citing a Braess-precondition card before proposing link removal. Referee rejects an infeasible or precondition-less intervention regardless of other scores. Explore seeds a ranked shortlist that leads with realistic levers. Keep theory cards (Braess/PoA existence, boundaries, PoA bounds) exempt from the precondition gate; tag cards `theory` vs `applied`. Ground the magnitudes in cited sources (FHWA ASCT, NYC CBD tolling evaluations, the 4/3 PoA bound).
+
 ## 6. Rewrite each SKILL.md and template body
 
 - `kanban/SKILL.md` + `shared.md` + `schema.md`: replace the software framing (build/test/lint/commit-of-code) with the research framing above; keep API endpoints, error handling, and field formats. `schema.md` documents the same fields, with research-specific guidance for `card_type`, `done_when` (gates), and the agent-written fields.
